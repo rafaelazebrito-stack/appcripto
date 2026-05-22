@@ -1,0 +1,2 @@
+# appcripto
+app_seguro
